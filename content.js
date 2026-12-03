@@ -48,3 +48,5 @@ window.REFLECTIONS = [
   {heading:"My answer, lived one day at a time",body:`<p>Jesus Christ is my Savior and the example of love I want my life to reflect. His message comforts me with grace and challenges me to become more honest, compassionate, and responsible.</p><p>My promise is simple: <strong>begin each day with intention, choose one concrete act of love, and end the day with honest reflection.</strong> I will not always do this perfectly. When I fall short, I want to return, make amends, and try again.</p>`,card:{label:"MY NEXT STEP",text:"Today, I will put my phone down, listen carefully, and help someone without needing recognition."}}
  ],pin:"Let my life be the reply: faith expressed through love, integrity, and service."}
 ];
+
+// hello there!
