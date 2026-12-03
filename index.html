@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17171c">
+  <meta name="description" content="Grace Space — a personal reflection on who Jesus Christ is in my life, expressed through a familiar community of channels.">
+  <title>Grace Space — A personal reflection</title>
+  <link rel="stylesheet" href="style.css"><script src="content.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<div class="app">
+ <aside class="channels" id="channelSidebar" aria-label="Server channels">
+  <div class="server-name"><span class="server-mark">✦</span><strong>Grace Space</strong><span class="chevron">⌄</span></div>
+  <div class="server-cover"><span class="cover-cross"></span><span class="cover-label">A LITTLE SPACE FOR FAITH.</span><strong>Always welcome.<br>Always loved.</strong><span class="cover-stars">✦ · ˚</span></div>
+  <div class="server-description"><span class="green-dot"></span> 2 members <span>•</span> One shared journey</div>
+  <nav id="channelNav" aria-label="Reflection sections"></nav>
+  <div class="sidebar-bottom">
+   <div class="voice-connected"><span data-icon="signal"></span><div><strong>Connected in prayer</strong><small>quiet-time / Grace Space</small></div><span class="connection-bars"><i></i><i></i><i></i></span></div>
+   <button class="account" id="profileButton" title="Personalize your profile"><span data-avatar="michael"></span><span class="account-name"><strong data-full-name></strong><small><span class="green-dot"></span> Growing in grace</small></span><span data-icon="settings"></span></button>
+  </div>
+ </aside>
+ <section class="main-shell">
+  <header class="channel-header"><button class="icon-button mobile-menu" id="menuButton" aria-label="Toggle channels" aria-expanded="false" data-icon="menu"></button><span class="header-hash">#</span><strong id="channelTitle"></strong><span class="header-divider"></span><span id="channelTopic"></span><div class="header-actions"><button class="icon-button" id="pinsButton" aria-label="Pinned messages" aria-expanded="false" data-icon="pin"></button><button class="icon-button active" id="membersButton" aria-label="Toggle members" aria-expanded="true" aria-controls="members" data-icon="members"></button><div class="search" title="Decorative search field"><input disabled aria-label="Search Grace Space (decorative)" placeholder="Search Grace Space"><span data-icon="search"></span></div></div></header>
+  <div class="workspace">
+   <main class="chat"><div class="messages" id="messages" tabindex="-1"></div><div class="composer"><span class="composer-plus">+</span><span id="composerText"></span><span data-icon="smile"></span></div><div class="composer-note">A personal reflection by <span data-full-name></span><span>Made with faith, still a work in progress.</span></div></main>
+   <aside class="members" id="members" aria-label="Server members">
+    <div class="activity-heading">Activity <span>⌄</span></div>
+    <div class="activity-card"><div class="activity-person"><span data-avatar="michael"></span><span data-short-name></span></div><span class="prayer-emoji" aria-label="Praying hands">🙏</span><strong>Prayed to god</strong><small><span data-icon="trophy"></span>14 times this week</small></div>
+    <div class="role-label savior-label">Savior — 1</div><div class="member"><span data-avatar="jesus"></span><div><strong class="jesus-name">Jesus Christ</strong><small>Always here for you</small></div><span class="crown">♛</span></div>
+    <div class="role-label saved-label">Saved — 1</div><button class="member member-button" id="memberProfile"><span data-avatar="michael"></span><div><strong data-short-name></strong><small>Walking by faith</small></div></button>
+    <div class="sidebar-verse"><span>✧</span><p>There is room for your<br>questions here.</p><small>Faith is a journey, not a performance.</small></div>
+   </aside>
+  </div>
+  <aside class="pins-panel" id="pinsPanel" hidden aria-label="Pinned messages"><div><strong>Pinned in this channel</strong><button class="icon-button" id="closePins" aria-label="Close pinned messages">×</button></div><div id="pinContent"></div></aside>
+ </section>
+</div>
+<dialog id="profileDialog"><form method="dialog"><button class="dialog-close icon-button" aria-label="Close profile">×</button><div class="profile-banner">✦ YOUR LITTLE CORNER OF GRACE</div><div class="profile-body"><span data-avatar="michael"></span><h2 data-full-name></h2><span class="profile-role">● Saved</span><p>Your photo is shared across your messages, member profile, prayer room, and account.</p><button class="upload-button" id="choosePhoto" type="button">Choose your profile photo</button><input id="photoInput" type="file" accept="image/*" hidden><button class="reset-photo" id="resetPhoto" type="button">Reset photo</button><small id="photoStatus" role="status">Photo changes are saved in this browser.</small></div></form></dialog>
+<div class="toast" id="toast" role="status"></div>
+</body></html>
